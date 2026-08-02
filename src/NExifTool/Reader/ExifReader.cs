@@ -105,6 +105,11 @@ namespace NExifTool.Reader
                 list.Add("-E");
             }
 
+            if(_opts.UseRawNumbers)
+            {
+                list.Add("-n");
+            }
+
             return list;
         }
     }
